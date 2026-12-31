@@ -95,7 +95,7 @@ class MkDocsNavEnhancements(mkdocs.plugins.BasePlugin):
             # with either "=" or "-". To do that, we need to check the line
             # after the current line, obviously only possible if we're not
             # on the last line.
-            if not line_number == len(lines):
+            if line_number + 1 < len(lines):
 
                 # We get the set of unique characters in the line, and
                 # check against the sets of ("=") or ("-") to verify that the
